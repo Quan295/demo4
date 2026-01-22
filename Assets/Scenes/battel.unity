@@ -237,6 +237,7 @@ GameObject:
   - component: {fileID: 1485913699}
   - component: {fileID: 1485913698}
   - component: {fileID: 1485913697}
+  - component: {fileID: 1485913700}
   m_Layer: 0
   m_Name: Short-Lazer-Ship
   m_TagString: Untagged
@@ -396,6 +397,21 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.048, y: 2.048}
   m_EdgeRadius: 0
+--- !u!114 &1485913700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1485913694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a5ac47aa7fdad845bdd5bb6b1c92d99, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bulletPrefabs: {fileID: 9138545186187439276, guid: ddef3284110c8b84b951929ce4f0b25c,
+    type: 3}
+  shootingInterval: 0.2
 --- !u!1 &1624788441
 GameObject:
   m_ObjectHideFlags: 0
