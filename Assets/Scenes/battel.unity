@@ -219,11 +219,79 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 245409712}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 986ddc1ee16deb54d8a62f6096bb5a76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1001 &257213910
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6586032087945621729, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_Name
+      value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.040989876
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.8391411
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663804038991047125, guid: 359c7d25100ba9d4497fe6a786770a25,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 359c7d25100ba9d4497fe6a786770a25, type: 3}
 --- !u!1 &1485913694
 GameObject:
   m_ObjectHideFlags: 0
@@ -234,11 +302,12 @@ GameObject:
   m_Component:
   - component: {fileID: 1485913696}
   - component: {fileID: 1485913695}
-  - component: {fileID: 1485913699}
-  - component: {fileID: 1485913698}
   - component: {fileID: 1485913697}
   - component: {fileID: 1485913700}
-  m_Layer: 0
+  - component: {fileID: 1485913702}
+  - component: {fileID: 1485913701}
+  - component: {fileID: 1485913703}
+  m_Layer: 6
   m_Name: Short-Lazer-Ship
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -309,7 +378,7 @@ Transform:
   m_GameObject: {fileID: 1485913694}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -2.4, z: 0}
+  m_LocalPosition: {x: -0.03, y: -1.91, z: -0.42}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -323,14 +392,14 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1485913694}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0eb41f2cd4a34c640ab7314296953cc9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   destructionFX: {fileID: 1587261729604890, guid: 600ec83cba1cec448bf41a6607229741,
     type: 3}
---- !u!114 &1485913698
+--- !u!114 &1485913700
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -339,19 +408,41 @@ MonoBehaviour:
   m_GameObject: {fileID: 1485913694}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c089f20f9a699574f8238edac2f9da56, type: 3}
+  m_Script: {fileID: 11500000, guid: 5a5ac47aa7fdad845bdd5bb6b1c92d99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  borders:
-    minXOffset: 1.5
-    maxXOffset: 1.5
-    minYOffset: 1.5
-    maxYOffset: 1.5
-    minX: 0
-    maxX: 0
-    minY: 0
-    maxY: 0
---- !u!61 &1485913699
+  bulletPrefabs: {fileID: 9138545186187439276, guid: ddef3284110c8b84b951929ce4f0b25c,
+    type: 3}
+  shootingInterval: 0.2
+  bulletOffset: {x: 0, y: 0.7, z: 0}
+--- !u!50 &1485913701
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1485913694}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!61 &1485913702
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -381,7 +472,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -397,7 +488,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.048, y: 2.048}
   m_EdgeRadius: 0
---- !u!114 &1485913700
+--- !u!114 &1485913703
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -406,12 +497,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1485913694}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5a5ac47aa7fdad845bdd5bb6b1c92d99, type: 3}
+  m_Script: {fileID: 11500000, guid: 673e5fd2de15fc448a4135218f7e3cec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bulletPrefabs: {fileID: 9138545186187439276, guid: ddef3284110c8b84b951929ce4f0b25c,
-    type: 3}
-  shootingInterval: 0.2
 --- !u!1 &1624788441
 GameObject:
   m_ObjectHideFlags: 0
@@ -518,3 +606,4 @@ SceneRoots:
   m_Roots:
   - {fileID: 245409715}
   - {fileID: 1485913696}
+  - {fileID: 257213910}
