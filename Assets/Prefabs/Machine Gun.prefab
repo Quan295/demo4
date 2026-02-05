@@ -103,6 +103,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   flySpeed: 15
+  damage: 1
 --- !u!61 &8247614239380526219
 BoxCollider2D:
   m_ObjectHideFlags: 0
